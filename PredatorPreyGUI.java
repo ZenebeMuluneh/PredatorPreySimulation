@@ -22,7 +22,7 @@ public class PredatorPreyGUI extends JFrame {
     private final JLabel stepLabel;
     private final JLabel countsLabel;
 
-    public PredatorPreyGUI(World world) {
+    public PredatorPreyGUI(final World world) {
         super("2D Predator-Prey Simulation - ECEg3101");
         this.world = world;
 
