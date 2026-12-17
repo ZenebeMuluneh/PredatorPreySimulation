@@ -1,19 +1,41 @@
-# 2D Predator–Prey Simulation (`ECEg3101`)
+# Debre Birhan University
+## College of Engineering
+### Department of Electrical and Computer Engineering
 
-Object-Oriented Programming (OOP) group project implementing a **20 × 20** grid simulation of **Doodlebugs** (predators, shown as **`X`**) and **Ants** (prey, shown as **`o`**) in Java Swing.
+- **Course Title:** Object Oriented Programming
+- **Course Code:** ECEg3101
+- **Project Title:** 2D Predator–Prey Simulation (`PredatorPreySimulation`)
 
-## Project Structure
+### Group Members
 
-- **`Organism.java`** — Superclass holding shared state (`row`, `col`, `age`, `moved`) and base behaviors.
+| No. | Name | Student ID |
+| :-: | :--- | :--- |
+| 1 | Alemseged Bogale | DBU1701225 |
+| 2 | Efrem Gezahgn | DBU1701261 |
+| 3 | Tamirat G/meskel | DBU1701071 |
+| 4 | Yared Gatew | DBU1701240 |
+| 5 | Yonas Zebene | DBU1701202 |
+| 6 | Yonnas Shitaw | DBU1701203 |
+| 7 | Zenebe Muluneh | DBU1701217 |
+
+- **Submitted To:** Daniel G.
+- **Submission Date:** Dec 23, 2026
+
+## Project Structure (`Source Packages > predatorpreysimulation`)
+
 - **`Ant.java`** — Subclass (`extends Organism`) that moves randomly to an adjacent empty cell and breeds after **3** time steps.
 - **`Doodlebug.java`** — Subclass (`extends Organism`) that hunts adjacent ants first (otherwise moves like an ant), breeds after **8** time steps, and starves if it does not eat an ant within **3** time steps.
-- **`World.java`** — Manages the `20 × 20` grid, initializes **5** doodlebugs and **100** ants, and advances each time step (doodlebugs move before ants).
-- **`PredatorPreyGUI.java`** — Swing UI (`JFrame`) rendering the grid, step counter, live counts, **Next Step**, and **Reset**.
+- **`Organism.java`** — Superclass holding shared state (`row`, `col`, `age`, `moved`) and base behaviors.
+- **`PredatorPreyGUI.java`** — Swing UI (`JFrame`) rendering the `20 × 20` grid (`X` for Doodlebugs, `o` for Ants, blank for empty), step counter, live counts, **Next Step**, and **Reset**.
 - **`PredatorPreySimulation.java`** — Entry point (`main` method) launching the application.
+- **`World.java`** — Manages the `20 × 20` grid, initializes **5** doodlebugs and **100** ants, and advances each time step (doodlebugs move before ants).
 
-## How to Run in NetBeans
+## How to Open and Run in NetBeans
 
-1. Open **NetBeans IDE** and open or create the project (`PredatorPreySimulation`).
-2. Place all six `.java` files inside the `predatorpreysimulation` package under **Source Packages**.
-3. Click **Clean and Build**, then **Run** (`F6`).
-4. Click **Next Step** to advance one time step at a time, or **Reset** to restart from **Time Step: 0**.
+1. Open **NetBeans IDE**.
+2. Click **File > New Project...**
+3. Under **Categories**, select **Java**, and under **Projects**, select **Java Application**, then click **Next**.
+4. Enter **Project Name** as `PredatorPreySimulation` and click **Finish**.
+5. Under **Source Packages**, create/open the `predatorpreysimulation` package and add each **Class Name** (`Organism`, `Ant`, `Doodlebug`, `World`, `PredatorPreyGUI`, `PredatorPreySimulation`) with its corresponding code.
+6. Press **F6** or click **Run Project** (green play icon) to open the **2D Predator-Prey Simulation - ECEg3101** window.
+7. Click **Next Step** to advance one step at a time and observe updates in `X` and `o`, or click **Reset** to return to **Time Step: 0**.
