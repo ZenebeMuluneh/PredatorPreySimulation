@@ -11,11 +11,11 @@
 | No. | Name | Student ID |
 | :-: | :--- | :--- |
 | 1 | Alemseged Bogale | DBU1701225 |
-| 2 | Efrem Gezahgn | DBU1701261 |
+| 2 | Ephrem Gezahegn | DBU1701261 |
 | 3 | Tamirat G/meskel | DBU1701071 |
 | 4 | Yared Gatew | DBU1701240 |
 | 5 | Yonas Zebene | DBU1701202 |
-| 6 | Yonnas Shitaw | DBU1701203 |
+| 6 | Yonas Shitaw | DBU1701203 |
 | 7 | Zenebe Muluneh | DBU1701217 |
 
 - **Submitted To:** Daniel G.
