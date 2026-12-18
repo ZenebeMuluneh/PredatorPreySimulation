@@ -2,10 +2,6 @@
 ## College of Engineering
 ### Department of Electrical and Computer Engineering
 
-[https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white]
-[https://img.shields.io/badge/UI-Java%20Swing-007396?style=flat-square]
-[https://img.shields.io/badge/Course-ECEg3101-1f6feb?style=flat-square]
-
 - **Course Title:** Object Oriented Programming
 - **Course Code:** `ECEg3101`
 - **Project Title:** 2D Predator–Prey Simulation (`PredatorPreySimulation`)
