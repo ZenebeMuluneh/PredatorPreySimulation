@@ -14,10 +14,13 @@ public class Ant extends Organism {
     @Override
     public void move(World world) {
         Random random = world.getRandom();
-        int[] destination = pickEmptyAdjacent(world, random);
+        int[][] directions = {{-1, 0}, {1, 0}, {0, -1}, {0, 1}};
+        int[] direction = directions[random.nextInt(directions.length)];
+        int nextRow = row + direction[0];
+        int nextCol = col + direction[1];
 
-        if (destination != null) {
-            world.moveOrganism(this, destination[0], destination[1]);
+        if (world.isInBounds(nextRow, nextCol) && world.getAt(nextRow, nextCol) == null) {
+            world.moveOrganism(this, nextRow, nextCol);
         }
         moved = true;
     }
