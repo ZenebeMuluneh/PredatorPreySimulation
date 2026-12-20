@@ -38,9 +38,12 @@ public class Doodlebug extends Organism {
             world.eatAndMove(this, prey[0], prey[1]);
             stepsSinceLastMeal = 0;
         } else {
-            int[] destination = pickEmptyAdjacent(world, random);
-            if (destination != null) {
-                world.moveOrganism(this, destination[0], destination[1]);
+            int[] direction = directions[random.nextInt(directions.length)];
+            int nextRow = row + direction[0];
+            int nextCol = col + direction[1];
+
+            if (world.isInBounds(nextRow, nextCol) && world.getAt(nextRow, nextCol) == null) {
+                world.moveOrganism(this, nextRow, nextCol);
             }
             stepsSinceLastMeal++;
         }
